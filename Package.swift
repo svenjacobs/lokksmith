@@ -25,7 +25,7 @@ let package = Package(
         .binaryTarget(
             name: "Lokksmith",
             url: "https://github.com/svenjacobs/lokksmith/releases/download/v2.6.1/Lokksmith.xcframework.zip", // x-release-please-version
-            checksum: "a415475c6ce07396bd5cb4cbcb35c8d4b0df270acbb057cab24d4f156d907891"
+            checksum: "b00b26c58d6f533943dae08777c26aa12a0df45ab0d667f4ac9cc8810e75e6bf"
         )
     ]
 )
